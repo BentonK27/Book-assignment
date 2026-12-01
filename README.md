@@ -1,2 +1,2 @@
 # Book-assignment
-Assignment about making a cless about books
+Assignment about making a class about books
