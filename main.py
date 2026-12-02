@@ -6,3 +6,5 @@ class Books:
     print(self.book + "by" + self.author)
 
 b1 = Book("Moby Dick", "Herman Melville")
+b2 = Book("Fahrenheit 451", "Ray Bradbury")
+b3 = Book("Slaughterhouse Five", "Kurt Vonnegut")
